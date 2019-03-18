@@ -17,4 +17,4 @@ Or you can use this from us server
 ### Attributes:
 
 * gsweb-date="Feb 18, 2019 15:37:25" - Attribute required with the date format indicated.
-* labels="true" - if you want show the **labels ** you need add the attribute _labels_ with the value _true_, if you **dont** need the labels you can _**put this attribute in false value or delete this attribute**_.
+* labels="true" - if you want show the **labels** you need add the attribute _labels_ with the value _true_, if you **dont** need the labels you can _**put this attribute in false value or delete this attribute**_.
